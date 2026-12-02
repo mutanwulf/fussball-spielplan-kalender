@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//fussball-spielplan-kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Mettmann 08 U15
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:35da34c8564c7a271d784b2c57a73b301a90ea3670c913c16b423f0002725a6e@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260905T102500
+DTEND;TZID=Europe/Berlin:20260905T121000
+SUMMARY:MSV Duisburg II - FC Mettmann 08 e.V. (3:0)
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/msv-d
+ uisburg-ii-fc-mettmann-08-ev/-/spiel/031UU49B7O000000VS5489BTVT7QHFUC
+URL:https://www.fussball.de/spiel/msv-duisburg-ii-fc-mettmann-08-ev/-/spiel
+ /031UU49B7O000000VS5489BTVT7QHFUC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:315a51029e1e15a386a1723f4383a323fc57064b424ed0e278beb8288ff7ebdd@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260905T105000
+DTEND;TZID=Europe/Berlin:20260905T123500
+SUMMARY:FC Mettmann 08 e.V. - Lohausener SV II (0:0)
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/fc-me
+ ttmann-08-ev-lohausener-sv-ii/-/spiel/031UU49BA4000000VS5489BTVT7QHFUC
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-lohausener-sv-ii/-/spie
+ l/031UU49BA4000000VS5489BTVT7QHFUC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9eafe9a4a8d714c7600f5064953b4e617fec770cc50266f7f3a0a77ab19fcfe3@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260905T114000
+DTEND;TZID=Europe/Berlin:20260905T132500
+SUMMARY:DJK Agon 08 - FC Mettmann 08 e.V. (0:1)
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/djk-a
+ gon-08-fc-mettmann-08-ev/-/spiel/031UU49BAS000000VS5489BTVT7QHFUC
+URL:https://www.fussball.de/spiel/djk-agon-08-fc-mettmann-08-ev/-/spiel/031
+ UU49BAS000000VS5489BTVT7QHFUC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:719501ddc60c7fe452ae745b289e4e02ebd24189afc5db52f36d548096e486cf@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260919T130000
+DTEND;TZID=Europe/Berlin:20260919T144500
+SUMMARY:FC Mettmann 08 - TSV Gruiten o.W. (0:4)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-tsv-gruiten/-/spiel/031PU0BPVG000000VS5489BUVSV0FPBG
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-tsv-gruiten/-/spiel/031
+ PU0BPVG000000VS5489BUVSV0FPBG
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b554fa4a604cf809e08437e6b67909bb2643a5ec18e5d16d3906361629a30193@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260922T183000
+DTEND;TZID=Europe/Berlin:20260922T201500
+SUMMARY:SSVg 06 Haan - FC Mettmann 08 e.V. (5:1)
+DESCRIPTION:Wettbewerb: Kreispokal\nhttps://www.fussball.de/spiel/ssvg-06-h
+ aan-fc-mettmann-08-ev/-/spiel/03219K47OC000000VS5489BUVSORQI22
+URL:https://www.fussball.de/spiel/ssvg-06-haan-fc-mettmann-08-ev/-/spiel/03
+ 219K47OC000000VS5489BUVSORQI22
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:03c836e4db56e8b86b4958c78613f556d245419f08b0dd68f18396e66bf2406b@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260926T113000
+DTEND;TZID=Europe/Berlin:20260926T131500
+SUMMARY:FC Mettmann 08 - TuS 05 Quettingen II (1:2)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-tus-05-quettingen-u15-2/-/spiel/031PU0BQ50000000VS5489BUVSV0FPBG
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-tus-05-quettingen-u15-2
+ /-/spiel/031PU0BQ50000000VS5489BUVSV0FPBG
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8c78e2e0c579d7aa09a12f79e6833d83e6284c7425fef17bc62d8806b0564b03@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261004T133000
+DTEND;TZID=Europe/Berlin:20261004T151500
+SUMMARY:Sportfreunde Baumberg II o.W. - FC Mettmann 08 (0:4)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/sportfre
+ unde-baumberg-u15-ii-ow-fc-mettmann-08-ev/-/spiel/031PU0BQDG000000VS5489BU
+ VSV0FPBG
+URL:https://www.fussball.de/spiel/sportfreunde-baumberg-u15-ii-ow-fc-mettma
+ nn-08-ev/-/spiel/031PU0BQDG000000VS5489BUVSV0FPBG
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2715f9f09420a48dd432732a2ab9a289b5c7cd5ecad85534cd109931944bd9a5@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261010T123000
+DTEND;TZID=Europe/Berlin:20261010T141500
+SUMMARY:FC Mettmann 08 - SV 1930 Rosellen (0:5)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-sv-1930-rosellen/-/spiel/031PU0BQJ4000000VS5489BUVSV0FPBG
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-sv-1930-rosellen/-/spie
+ l/031PU0BQJ4000000VS5489BUVSV0FPBG
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e52b6cfadd1a9d40129bdd704f8d20cf5796b927b46dfacb584b9e8241053c44@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261107T144500
+DTEND;TZID=Europe/Berlin:20261107T163000
+SUMMARY:DJK Neuss-Gnadental - FC Mettmann 08 (0:9)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/djk-neus
+ s-gnadental-fc-mettmann-08-ev/-/spiel/031PU0BQT4000000VS5489BUVSV0FPBG
+URL:https://www.fussball.de/spiel/djk-neuss-gnadental-fc-mettmann-08-ev/-/s
+ piel/031PU0BQT4000000VS5489BUVSV0FPBG
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7d6d58d00c99af5afad66628001daf9a7390de026b863591ffc54f5d81615cbc@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261114T144500
+DTEND;TZID=Europe/Berlin:20261114T163000
+SUMMARY:FC Mettmann 08 - FC 1911 Zons (1:0)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-fc-1911-zons/-/spiel/031PU0BR2O000000VS5489BUVSV0FPBG
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-fc-1911-zons/-/spiel/03
+ 1PU0BR2O000000VS5489BUVSV0FPBG
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5e6966dad29c14e71e48877b0228d524cd61af0898a2452155cfc52081cb07a5@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261202T180000
+DTEND;TZID=Europe/Berlin:20261202T194500
+SUMMARY:FC Mettmann 08 - 1.FC Wülfrath
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-1fc-wuelfrath/-/spiel/031PU0BRF0000000VS5489BUVSV0FPBG
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-1fc-wuelfrath/-/spiel/0
+ 31PU0BRF0000000VS5489BUVSV0FPBG
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9b19009462b22b8cc62b80d62135809fcc5f78547004e5af264ef743dce674d7@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261212T120000
+DTEND;TZID=Europe/Berlin:20261212T134500
+SUMMARY:FC Mettmann 08 - JSG Grimlinghausen-Norf
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-jsg-grimlinghausen-norf/-/spiel/031PU0BRTK000000VS5489BUVSV0FPBG
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-jsg-grimlinghausen-norf
+ /-/spiel/031PU0BRTK000000VS5489BUVSV0FPBG
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

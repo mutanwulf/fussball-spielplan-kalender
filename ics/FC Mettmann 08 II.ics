@@ -1,0 +1,313 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//fussball-spielplan-kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Mettmann 08 II
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:788fd03948148f61a41a978e3feadc1e29ee9e76724e670958c05ca90a27b838@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260906T123000
+DTEND;TZID=Europe/Berlin:20260906T141500
+SUMMARY:FC Mettmann 08 II - FC Langenberg (3:4)
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-fc-langenberg/-/spiel/031J9CCL7C000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-fc-langenberg/-/spiel/0
+ 31J9CCL7C000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a4ce966bf7f802a1e88fbe811ee7943610c7510308740373c98772e7fd7fd24e@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260913T130000
+DTEND;TZID=Europe/Berlin:20260913T144500
+SUMMARY:ASV Mettmann 2 - FC Mettmann 08 II (3:0)
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/asv-mett
+ mann-2-fc-mettmann-08-ii/-/spiel/031J9CCKES000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/asv-mettmann-2-fc-mettmann-08-ii/-/spiel/
+ 031J9CCKES000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:22a0de32571a9582a5c020cb6a90792615f7b796ed6cbdfb8cc67cff5a1a304b@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260920T123000
+DTEND;TZID=Europe/Berlin:20260920T141500
+SUMMARY:FC Mettmann 08 II - FK Jugoslavija Wuppertal 3 (3:5)
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-fk-jugoslavija-wuppertal-3/-/spiel/031J9CCJL0000000VS5489BUVVKNM
+ R0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-fk-jugoslavija-wupperta
+ l-3/-/spiel/031J9CCJL0000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca0607980331b90d8683ee478af76a7096d3c395871affcef9fd3ec7d4fbccf@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260927T110000
+DTEND;TZID=Europe/Berlin:20260927T124500
+SUMMARY:SV Union Velbert 2 - FC Mettmann 08 II (0:2)
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/sv-union
+ -velbert-2-fc-mettmann-08-ii/-/spiel/031J9CCJDO000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/sv-union-velbert-2-fc-mettmann-08-ii/-/sp
+ iel/031J9CCJDO000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e10c4b76e5e3380b0af3fd5f0b58c42cc0e9c756f61ff918a97b9c216d8dac32@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261004T123000
+DTEND;TZID=Europe/Berlin:20261004T141500
+SUMMARY:FC Mettmann 08 II - VfL Wuppertal (0:2)
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-vfl-wuppertal/-/spiel/031J9CCI3G000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-vfl-wuppertal/-/spiel/0
+ 31J9CCI3G000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:92e2279f3d97c64bd3f3f910a9f474764b003b5f03900bd08268dbe3188b6a4c@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261011T133000
+DTEND;TZID=Europe/Berlin:20261011T151500
+SUMMARY:FC Iraklis Neviges - FC Mettmann 08 II (3:1)
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-irakl
+ is-neviges-fc-mettmann-08-ii/-/spiel/031J9CCHOC000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-iraklis-neviges-fc-mettmann-08-ii/-/sp
+ iel/031J9CCHOC000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f2418078690116f4800271ea5235b59ec349aedbb02338c2d403158301901f55@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261025T130000
+DTEND;TZID=Europe/Berlin:20261025T144500
+SUMMARY:FC ROT WEISS Heiligenhaus e.V. zg. - FC Mettmann 08 II (0:7)
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-rot-w
+ eiss-heiligenhaus-ev-fc-mettmann-08-ii/-/spiel/031J9CCGCG000000VS5489BUVVK
+ NMR0J
+URL:https://www.fussball.de/spiel/fc-rot-weiss-heiligenhaus-ev-fc-mettmann-
+ 08-ii/-/spiel/031J9CCGCG000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8abcf2bf61058f275c0e6c94ad1fa9ca105e9ebeff010b51fca45548a53ba652@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261108T123000
+DTEND;TZID=Europe/Berlin:20261108T141500
+SUMMARY:FC Mettmann 08 II - SC Velbert 3 (1:2)
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-sc-velbert-3/-/spiel/031J9CCFJO000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-sc-velbert-3/-/spiel/03
+ 1J9CCFJO000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9144df6f4000b2659cb1c77c1b89171d7dae2dc72e3d36893780b44d591b01c5@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261115T130000
+DTEND;TZID=Europe/Berlin:20261115T144500
+SUMMARY:Blau-Weiß Langenberg 2 - FC Mettmann 08 II (0:3)
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/blau-wei
+ ss-langenberg-2-fc-mettmann-08-ii/-/spiel/031J9CCF44000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/blau-weiss-langenberg-2-fc-mettmann-08-ii
+ /-/spiel/031J9CCF44000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c4972676e2d0fb7a64f115f90871de428b374571a7c987da393745de963d5b7e@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261119T193000
+DTEND;TZID=Europe/Berlin:20261119T211500
+SUMMARY:FC Mettmann 08 II - TSV Union Wuppertal 2 (5:2)
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-tsv-union-wuppertal-2/-/spiel/031J9CCEI0000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-tsv-union-wuppertal-2/-
+ /spiel/031J9CCEI0000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:be9e90f2f1a9d82ff1b6ee57bc5c1437d789c9ca97dbaf52818083ff940922e6@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261210T193000
+DTEND;TZID=Europe/Berlin:20261210T211500
+SUMMARY:FC Mettmann 08 II - TSV Einigkeit Dornap-Düssel 2
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-tsv-einigkeit-dornap-duessel-2/-/spiel/031J9CCDV0000000VS5489BUV
+ VKNMR0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-tsv-einigkeit-dornap-du
+ essel-2/-/spiel/031J9CCDV0000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:03ca82621a3a980fab1c954385e5f43852046d58baec535484e8345e959e3e26@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261220T130000
+DTEND;TZID=Europe/Berlin:20261220T144500
+SUMMARY:SC Sonnborn 07 II - FC Mettmann 08 II
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/sc-sonnb
+ orn-07-ii-fc-mettmann-08-ii/-/spiel/031J9CCDBS000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/sc-sonnborn-07-ii-fc-mettmann-08-ii/-/spi
+ el/031J9CCDBS000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d875be49d559239b29190f659df9cb067e3962c6d1c647308e11932f687a221c@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20270124T123000
+DTEND;TZID=Europe/Berlin:20270124T141500
+SUMMARY:FC Mettmann 08 II - TSV Fortuna Wuppertal
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-tsv-fortuna-wuppertal/-/spiel/031J9CCC5S000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-tsv-fortuna-wuppertal/-
+ /spiel/031J9CCC5S000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:03627ab151a6b166eb11166e26b663f3ec57a184b65d095fe6bfc673b26622b5@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20270131T123000
+DTEND;TZID=Europe/Berlin:20270131T141500
+SUMMARY:FC Mettmann 08 II - TSV Gruiten 2
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-tsv-gruiten-2/-/spiel/031J9CDDFK000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-tsv-gruiten-2/-/spiel/0
+ 31J9CDDFK000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9492d89f1c1221d5f37e261e0a92104bd76a3be3705b9c22bfa72405a4d04ae8@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20270207T120000
+DTEND;TZID=Europe/Berlin:20270207T134500
+SUMMARY:SSVg 09/​12 Heiligenhaus 2 - FC Mettmann 08 II
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/ssvg-09-
+ 12-heiligenhaus-2-fc-mettmann-08-ii/-/spiel/031J9CDBHO000000VS5489BUVVKNMR
+ 0J
+URL:https://www.fussball.de/spiel/ssvg-09-12-heiligenhaus-2-fc-mettmann-08-
+ ii/-/spiel/031J9CDBHO000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5a49d2c3932f4cfa3c61dfeeed0b94c68b728c55899e7e9e5c846ee03ae95a81@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20270214T123000
+DTEND;TZID=Europe/Berlin:20270214T141500
+SUMMARY:FC Mettmann 08 II - Stella Azzurra Velbert
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-stella-azzurra-velbert/-/spiel/031J9CDAGK000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-stella-azzurra-velbert/
+ -/spiel/031J9CDAGK000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0ab3578af7bdae12b3c26bb209ad71192282fe0353c36ce8b2e0880783617512@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20270221T151500
+DTEND;TZID=Europe/Berlin:20270221T170000
+SUMMARY:FC Langenberg - FC Mettmann 08 II
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-lange
+ nberg-fc-mettmann-08-ii/-/spiel/031J9CD8SO000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-langenberg-fc-mettmann-08-ii/-/spiel/0
+ 31J9CD8SO000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dd98c31fc242884a3a8f18f4a49257eab76c93727693d11ee027f2ce2990d37e@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20270228T123000
+DTEND;TZID=Europe/Berlin:20270228T141500
+SUMMARY:FC Mettmann 08 II - ASV Mettmann 2
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-asv-mettmann-2/-/spiel/031J9CD7H8000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-asv-mettmann-2/-/spiel/
+ 031J9CD7H8000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:df5f3ef3f08e7690cb5b85874c0df811cc8b2b410fa938cd9c040b63779433ea@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20270307T113000
+DTEND;TZID=Europe/Berlin:20270307T131500
+SUMMARY:FK Jugoslavija Wuppertal 3 - FC Mettmann 08 II
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fk-jugos
+ lavija-wuppertal-3-fc-mettmann-08-ii/-/spiel/031J9CD694000000VS5489BUVVKNM
+ R0J
+URL:https://www.fussball.de/spiel/fk-jugoslavija-wuppertal-3-fc-mettmann-08
+ -ii/-/spiel/031J9CD694000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9d2bbc71d5b6cf8f11dc3508f528defafbc3de82409c96bfce0e6cbb4e424605@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20270314T123000
+DTEND;TZID=Europe/Berlin:20270314T141500
+SUMMARY:FC Mettmann 08 II - SV Union Velbert 2
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ii-sv-union-velbert-2/-/spiel/031J9CD5SS000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-sv-union-velbert-2/-/sp
+ iel/031J9CD5SS000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,216 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//fussball-spielplan-kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Mettmann 08 U13-2
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:255b810012c9f910ce6b51cb11691df861ad3f6b68e7e377240704cf67f71b68@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260905T113000
+DTEND;TZID=Europe/Berlin:20260905T131500
+SUMMARY:FC Mettmann 08 e.V. 2 - Team 4
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/fc-me
+ ttmann-08-ev-2-team-4/-/spiel/031V95C6FS000000VS5489BTVT7QHFUC
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-2-team-4/-/spiel/031V95
+ C6FS000000VS5489BTVT7QHFUC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:afc7220a42540baa2d3115dde19987a83d59a21d5e9a3f03de9fee02a6e8fa70@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260905T120000
+DTEND;TZID=Europe/Berlin:20260905T134500
+SUMMARY:FC Mettmann 08 e.V. 2 - FC Mettmann 08 e.V. (0:12)
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/fc-me
+ ttmann-08-ev-2-fc-mettmann-08-ev/-/spiel/031V95C6I4000000VS5489BTVT7QHFUC
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-2-fc-mettmann-08-ev/-/s
+ piel/031V95C6I4000000VS5489BTVT7QHFUC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1fb5da80c9fc311497fb7767e5db44c03ecf90bc9856947a5b6095fcf2fe6353@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260905T123000
+DTEND;TZID=Europe/Berlin:20260905T141500
+SUMMARY:TSV Solingen U13 II - FC Mettmann 08 e.V. 2 (7:2)
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/tsv-s
+ olingen-u13-ii-fc-mettmann-08-ev-2/-/spiel/031V95C6M0000000VS5489BTVT7QHFU
+ C
+URL:https://www.fussball.de/spiel/tsv-solingen-u13-ii-fc-mettmann-08-ev-2/-
+ /spiel/031V95C6M0000000VS5489BTVT7QHFUC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:14fc26e8c37c7384ba8d803e83bccc06857fc02831647244db3193b42e12da10@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260912T114500
+DTEND;TZID=Europe/Berlin:20260912T133000
+SUMMARY:SV Wersten 04 II - FC Mettmann 08 e.V. II (14:1)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/sv-werst
+ en-04-ii-m-u13-ii-fc-mettmann-08-ev-2/-/spiel/031QLVCH5O000000VS5489BTVT8K
+ 11BC
+URL:https://www.fussball.de/spiel/sv-wersten-04-ii-m-u13-ii-fc-mettmann-08-
+ ev-2/-/spiel/031QLVCH5O000000VS5489BTVT8K11BC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1c13a8d29f76494c96331caad5216255ed9e33ff91f2c45b7ca2e6f40afe22c0@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20260926T150000
+DTEND;TZID=Europe/Berlin:20260926T164500
+SUMMARY:FC Mettmann 08 e.V. II - FC 1911 Zons (2:11)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-2-fc-1911-zons/-/spiel/031QLVCHLS000000VS5489BTVT8K11BC
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-2-fc-1911-zons/-/spiel/
+ 031QLVCHLS000000VS5489BTVT8K11BC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b4c8760e8048569f95438f6bd2b10fabce125eeaeda103649462c2e7111ece@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261010T144500
+DTEND;TZID=Europe/Berlin:20261010T163000
+SUMMARY:Inter Monheim - FC Mettmann 08 e.V. II (19:0)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/inter-mo
+ nheim-u13-fc-mettmann-08-ev-2/-/spiel/031QLVCI5G000000VS5489BTVT8K11BC
+URL:https://www.fussball.de/spiel/inter-monheim-u13-fc-mettmann-08-ev-2/-/s
+ piel/031QLVCI5G000000VS5489BTVT8K11BC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0bec66cbc7ab5172f61981b5801b83a4a2d96669816f058056fc7a543b1cc01c@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261107T120000
+DTEND;TZID=Europe/Berlin:20261107T134500
+SUMMARY:FC Mettmann 08 e.V. II - JSG Grimlinghausen-Norf II (0:7)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-2-jsg-grimlinghausen-norf-2/-/spiel/031QLVCIES000000VS5489BTVT8K
+ 11BC
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-2-jsg-grimlinghausen-no
+ rf-2/-/spiel/031QLVCIES000000VS5489BTVT8K11BC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3812ae1e9e1b2ccda44210727f3ef6eea06efa71559d34ab9d859cc14d6ef5cf@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261114T131500
+DTEND;TZID=Europe/Berlin:20261114T150000
+SUMMARY:FC Mettmann 08 e.V. II - 1. FC Monheim (0:7)
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-2-1fc-monheim/-/spiel/031QLVCHVO000000VS5489BTVT8K11BC
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-2-1fc-monheim/-/spiel/0
+ 31QLVCHVO000000VS5489BTVT8K11BC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b77169d270799dbe73e4c0ed53d2d71ece437a6b4e4d2111abe9799ddd49b0d0@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261128T120000
+DTEND;TZID=Europe/Berlin:20261128T134500
+SUMMARY:[Nichtantritt GAST] SSVg Velbert 02 II - FC Mettmann 08 e.V. II
+DESCRIPTION:Wettbewerb: Kreisliga A\nStatus: Nichtantritt GAST\nhttps://www
+ .fussball.de/spiel/ssvg-velbert-02-2-fc-mettmann-08-ev-2/-/spiel/031QLVCIH
+ C000000VS5489BTVT8K11BC
+URL:https://www.fussball.de/spiel/ssvg-velbert-02-2-fc-mettmann-08-ev-2/-/s
+ piel/031QLVCIHC000000VS5489BTVT8K11BC
+STATUS:CANCELLED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:92da1cb69870aeb260047643b2788997ae1f3a7d8d4e33a52cf346392e88f307@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261205T110000
+DTEND;TZID=Europe/Berlin:20261205T124500
+SUMMARY:FC Mettmann 08 e.V. II - TSV Urdenbach
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-2-tsv-urdenbach-u13/-/spiel/031QLVCIUG000000VS5489BTVT8K11BC
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-2-tsv-urdenbach-u13/-/s
+ piel/031QLVCIUG000000VS5489BTVT8K11BC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:406fada35ded471fba28804923e7308648cf58db0569e5f133da22a7f88544a5@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261206T140000
+DTEND;TZID=Europe/Berlin:20261206T154500
+SUMMARY:FC Mettmann 08 e.V. II - Sportfreunde 06 Neuwerk II
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
+ ann-08-ev-2-sportfreunde-06-neuwerk-2/-/spiel/031QLVCJF0000000VS5489BTVT8K
+ 11BC
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-2-sportfreunde-06-neuwe
+ rk-2/-/spiel/031QLVCJF0000000VS5489BTVT8K11BC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fb0003da8af0bbaf197f3b08f59698b0d0d5830b1b4128f72fa17de2e578f24e@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261212T144500
+DTEND;TZID=Europe/Berlin:20261212T163000
+SUMMARY:DJK Agon 08 - FC Mettmann 08 e.V. II
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/djk-agon
+ -08-fc-mettmann-08-ev-2/-/spiel/031QLVCJ40000000VS5489BTVT8K11BC
+URL:https://www.fussball.de/spiel/djk-agon-08-fc-mettmann-08-ev-2/-/spiel/0
+ 31QLVCJ40000000VS5489BTVT8K11BC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:76afde321dbd5820677a5a91b2bb11e03904e9f38a67db42c9b523cf0f5d4b28@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261202T083212Z
+DTSTART;TZID=Europe/Berlin:20261219T103000
+DTEND;TZID=Europe/Berlin:20261219T121500
+SUMMARY:SV Oberbilk Düsseldorf - FC Mettmann 08 e.V. II
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/sv-oberb
+ ilk-duesseldorf-fc-mettmann-08-ev-2/-/spiel/031QLVCJGC000000VS5489BTVT8K11
+ BC
+URL:https://www.fussball.de/spiel/sv-oberbilk-duesseldorf-fc-mettmann-08-ev
+ -2/-/spiel/031QLVCJGC000000VS5489BTVT8K11BC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

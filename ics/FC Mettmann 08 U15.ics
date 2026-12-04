@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:35da34c8564c7a271d784b2c57a73b301a90ea3670c913c16b423f0002725a6e@fussba
- ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
-DTSTART;TZID=Europe/Berlin:20260905T102500
-DTEND;TZID=Europe/Berlin:20260905T121000
-SUMMARY:MSV Duisburg II - FC Mettmann 08 e.V. (3:0)
-DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/msv-d
- uisburg-ii-fc-mettmann-08-ev/-/spiel/031UU49B7O000000VS5489BTVT7QHFUC
-URL:https://www.fussball.de/spiel/msv-duisburg-ii-fc-mettmann-08-ev/-/spiel
- /031UU49B7O000000VS5489BTVT7QHFUC
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:315a51029e1e15a386a1723f4383a323fc57064b424ed0e278beb8288ff7ebdd@fussba
  ll-spielplan-kalender
 DTSTAMP:20261202T083212Z
@@ -169,10 +155,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5e6966dad29c14e71e48877b0228d524cd61af0898a2452155cfc52081cb07a5@fussba
  ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
+DTSTAMP:20261204T055005Z
 DTSTART;TZID=Europe/Berlin:20261202T180000
 DTEND;TZID=Europe/Berlin:20261202T194500
-SUMMARY:FC Mettmann 08 - 1.FC Wülfrath
+SUMMARY:FC Mettmann 08 - 1.FC Wülfrath (3:3)
 DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
  ann-08-ev-1fc-wuelfrath/-/spiel/031PU0BRF0000000VS5489BUVSV0FPBG
 URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-1fc-wuelfrath/-/spiel/0

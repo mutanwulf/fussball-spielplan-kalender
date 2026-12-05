@@ -158,10 +158,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:92da1cb69870aeb260047643b2788997ae1f3a7d8d4e33a52cf346392e88f307@fussba
  ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
+DTSTAMP:20261205T140733Z
 DTSTART;TZID=Europe/Berlin:20261205T110000
 DTEND;TZID=Europe/Berlin:20261205T124500
-SUMMARY:FC Mettmann 08 e.V. II - TSV Urdenbach
+SUMMARY:FC Mettmann 08 e.V. II - TSV Urdenbach (0:16)
 DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
  ann-08-ev-2-tsv-urdenbach-u13/-/spiel/031QLVCIUG000000VS5489BTVT8K11BC
 URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-2-tsv-urdenbach-u13/-/s

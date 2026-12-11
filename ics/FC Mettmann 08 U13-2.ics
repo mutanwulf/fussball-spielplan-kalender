@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:255b810012c9f910ce6b51cb11691df861ad3f6b68e7e377240704cf67f71b68@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261211T215027Z
+DTSTART;TZID=Europe/Berlin:20260905T113000
+DTEND;TZID=Europe/Berlin:20260905T131500
+SUMMARY:FC Mettmann 08 e.V. 2 - Team 4
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/fc-me
+ ttmann-08-ev-2-team-4/-/spiel/031V95C6FS000000VS5489BTVT7QHFUC
+URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-2-team-4/-/spiel/031V95
+ C6FS000000VS5489BTVT7QHFUC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:afc7220a42540baa2d3115dde19987a83d59a21d5e9a3f03de9fee02a6e8fa70@fussba
  ll-spielplan-kalender
 DTSTAMP:20261202T083212Z
@@ -127,21 +141,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:b77169d270799dbe73e4c0ed53d2d71ece437a6b4e4d2111abe9799ddd49b0d0@fussba
- ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
-DTSTART;TZID=Europe/Berlin:20261128T120000
-DTEND;TZID=Europe/Berlin:20261128T134500
-SUMMARY:[Nichtantritt GAST] SSVg Velbert 02 II - FC Mettmann 08 e.V. II
-DESCRIPTION:Wettbewerb: Kreisliga A\nStatus: Nichtantritt GAST\nhttps://www
- .fussball.de/spiel/ssvg-velbert-02-2-fc-mettmann-08-ev-2/-/spiel/031QLVCIH
- C000000VS5489BTVT8K11BC
-URL:https://www.fussball.de/spiel/ssvg-velbert-02-2-fc-mettmann-08-ev-2/-/s
- piel/031QLVCIHC000000VS5489BTVT8K11BC
-STATUS:CANCELLED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:92da1cb69870aeb260047643b2788997ae1f3a7d8d4e33a52cf346392e88f307@fussba
  ll-spielplan-kalender
 DTSTAMP:20261205T140733Z
@@ -173,14 +172,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fb0003da8af0bbaf197f3b08f59698b0d0d5830b1b4128f72fa17de2e578f24e@fussba
  ll-spielplan-kalender
-DTSTAMP:20261206T141637Z
+DTSTAMP:20261211T215027Z
 DTSTART;TZID=Europe/Berlin:20261212T153000
 DTEND;TZID=Europe/Berlin:20261212T171500
-SUMMARY:DJK Agon 08 - FC Mettmann 08 e.V. II
-DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/djk-agon
- -08-fc-mettmann-08-ev-2/-/spiel/031QLVCJ40000000VS5489BTVT8K11BC
+SUMMARY:[Nichtantritt GAST] DJK Agon 08 - FC Mettmann 08 e.V. II
+DESCRIPTION:Wettbewerb: Kreisliga A\nStatus: Nichtantritt GAST\nhttps://www
+ .fussball.de/spiel/djk-agon-08-fc-mettmann-08-ev-2/-/spiel/031QLVCJ4000000
+ 0VS5489BTVT8K11BC
 URL:https://www.fussball.de/spiel/djk-agon-08-fc-mettmann-08-ev-2/-/spiel/0
  31QLVCJ40000000VS5489BTVT8K11BC
+STATUS:CANCELLED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b77169d270799dbe73e4c0ed53d2d71ece437a6b4e4d2111abe9799ddd49b0d0@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261211T215027Z
+DTSTART;TZID=Europe/Berlin:20261216T180000
+DTEND;TZID=Europe/Berlin:20261216T194500
+SUMMARY:SSVg Velbert 02 II - FC Mettmann 08 e.V. II
+DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/ssvg-vel
+ bert-02-2-fc-mettmann-08-ev-2/-/spiel/031QLVCIHC000000VS5489BTVT8K11BC
+URL:https://www.fussball.de/spiel/ssvg-velbert-02-2-fc-mettmann-08-ev-2/-/s
+ piel/031QLVCIHC000000VS5489BTVT8K11BC
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

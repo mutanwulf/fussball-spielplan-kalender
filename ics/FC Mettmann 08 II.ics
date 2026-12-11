@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:788fd03948148f61a41a978e3feadc1e29ee9e76724e670958c05ca90a27b838@fussba
- ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
-DTSTART;TZID=Europe/Berlin:20260906T123000
-DTEND;TZID=Europe/Berlin:20260906T141500
-SUMMARY:FC Mettmann 08 II - FC Langenberg (3:4)
-DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
- ann-08-ii-fc-langenberg/-/spiel/031J9CCL7C000000VS5489BUVVKNMR0J
-URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-fc-langenberg/-/spiel/0
- 31J9CCL7C000000VS5489BUVVKNMR0J
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:a4ce966bf7f802a1e88fbe811ee7943610c7510308740373c98772e7fd7fd24e@fussba
  ll-spielplan-kalender
 DTSTAMP:20261202T083212Z
@@ -307,6 +293,20 @@ DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/fc-mettm
  ann-08-ii-sv-union-velbert-2/-/spiel/031J9CD5SS000000VS5489BUVVKNMR0J
 URL:https://www.fussball.de/spiel/fc-mettmann-08-ii-sv-union-velbert-2/-/sp
  iel/031J9CD5SS000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d833da01c261276c042a01e97c157868f97ad0f64c1dfc06e114d33e36f5bba1@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261211T215027Z
+DTSTART;TZID=Europe/Berlin:20270321T173000
+DTEND;TZID=Europe/Berlin:20270321T191500
+SUMMARY:VfL Wuppertal - FC Mettmann 08 II
+DESCRIPTION:Wettbewerb: Kreisliga B\nhttps://www.fussball.de/spiel/vfl-wupp
+ ertal-fc-mettmann-08-ii/-/spiel/031J9CD3MK000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/vfl-wuppertal-fc-mettmann-08-ii/-/spiel/0
+ 31J9CD3MK000000VS5489BUVVKNMR0J
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

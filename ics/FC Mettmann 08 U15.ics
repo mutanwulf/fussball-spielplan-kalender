@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:315a51029e1e15a386a1723f4383a323fc57064b424ed0e278beb8288ff7ebdd@fussba
- ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
-DTSTART;TZID=Europe/Berlin:20260905T105000
-DTEND;TZID=Europe/Berlin:20260905T123500
-SUMMARY:FC Mettmann 08 e.V. - Lohausener SV II (0:0)
-DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/fc-me
- ttmann-08-ev-lohausener-sv-ii/-/spiel/031UU49BA4000000VS5489BTVT7QHFUC
-URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-lohausener-sv-ii/-/spie
- l/031UU49BA4000000VS5489BTVT7QHFUC
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:9eafe9a4a8d714c7600f5064953b4e617fec770cc50266f7f3a0a77ab19fcfe3@fussba
  ll-spielplan-kalender
 DTSTAMP:20261202T083212Z
@@ -169,10 +155,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9b19009462b22b8cc62b80d62135809fcc5f78547004e5af264ef743dce674d7@fussba
  ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
+DTSTAMP:20261212T203219Z
 DTSTART;TZID=Europe/Berlin:20261212T120000
 DTEND;TZID=Europe/Berlin:20261212T134500
-SUMMARY:FC Mettmann 08 - JSG Grimlinghausen-Norf
+SUMMARY:FC Mettmann 08 - JSG Grimlinghausen-Norf (1:0)
 DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/fc-mettm
  ann-08-ev-jsg-grimlinghausen-norf/-/spiel/031PU0BRTK000000VS5489BUVSV0FPBG
 URL:https://www.fussball.de/spiel/fc-mettmann-08-ev-jsg-grimlinghausen-norf

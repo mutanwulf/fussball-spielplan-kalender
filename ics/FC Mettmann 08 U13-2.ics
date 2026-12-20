@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1fb5da80c9fc311497fb7767e5db44c03ecf90bc9856947a5b6095fcf2fe6353@fussba
- ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
-DTSTART;TZID=Europe/Berlin:20260905T123000
-DTEND;TZID=Europe/Berlin:20260905T141500
-SUMMARY:TSV Solingen U13 II - FC Mettmann 08 e.V. 2 (7:2)
-DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/tsv-s
- olingen-u13-ii-fc-mettmann-08-ev-2/-/spiel/031V95C6M0000000VS5489BTVT7QHFU
- C
-URL:https://www.fussball.de/spiel/tsv-solingen-u13-ii-fc-mettmann-08-ev-2/-
- /spiel/031V95C6M0000000VS5489BTVT7QHFUC
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:14fc26e8c37c7384ba8d803e83bccc06857fc02831647244db3193b42e12da10@fussba
  ll-spielplan-kalender
 DTSTAMP:20261202T083212Z
@@ -172,10 +157,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:76afde321dbd5820677a5a91b2bb11e03904e9f38a67db42c9b523cf0f5d4b28@fussba
  ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
+DTSTAMP:20261220T104034Z
 DTSTART;TZID=Europe/Berlin:20261219T103000
 DTEND;TZID=Europe/Berlin:20261219T121500
-SUMMARY:SV Oberbilk Düsseldorf - FC Mettmann 08 e.V. II
+SUMMARY:SV Oberbilk Düsseldorf - FC Mettmann 08 e.V. II (7:0)
 DESCRIPTION:Wettbewerb: Kreisliga A\nhttps://www.fussball.de/spiel/sv-oberb
  ilk-duesseldorf-fc-mettmann-08-ev-2/-/spiel/031QLVCJGC000000VS5489BTVT8K11
  BC

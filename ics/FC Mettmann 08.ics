@@ -26,48 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:27f0a08aa761513dd68cec6c7c2815eb2cd4fe85ed481ad3db2ac0d455fffa35@fussba
- ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
-DTSTART;TZID=Europe/Berlin:20260927T150000
-DTEND;TZID=Europe/Berlin:20260927T164500
-SUMMARY:SV Holthausen Biene - SV GW Mühlen (6:4)
-DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-holtha
- usen-biene-sv-gw-muehlen/-/spiel/0315MRNTK8000000VS5489BTVU7GTVLE
-URL:https://www.fussball.de/spiel/sv-holthausen-biene-sv-gw-muehlen/-/spiel
- /0315MRNTK8000000VS5489BTVU7GTVLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:32ffc66f9079c7b9bd0fcba16924d1b28e1933e0cb421e9ef860bcd01b152e4f@fussba
- ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
-DTSTART;TZID=Europe/Berlin:20261004T150000
-DTEND;TZID=Europe/Berlin:20261004T164500
-SUMMARY:TV Dinklage - SV Holthausen Biene (7:1)
-DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/tv-dinkla
- ge-sv-holthausen-biene/-/spiel/0315MRNTG0000000VS5489BTVU7GTVLE
-URL:https://www.fussball.de/spiel/tv-dinklage-sv-holthausen-biene/-/spiel/0
- 315MRNTG0000000VS5489BTVU7GTVLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:0b993051fc078394d7ce1871b7b1e3bb14dd478f233307c7f238b37a502c0d34@fussba
- ll-spielplan-kalender
-DTSTAMP:20261202T083212Z
-DTSTART;TZID=Europe/Berlin:20261011T150000
-DTEND;TZID=Europe/Berlin:20261011T164500
-SUMMARY:SV Holthausen Biene - SV Bevern (1:2)
-DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-holtha
- usen-biene-sv-bevern/-/spiel/0315MRNSTO000000VS5489BTVU7GTVLE
-URL:https://www.fussball.de/spiel/sv-holthausen-biene-sv-bevern/-/spiel/031
- 5MRNSTO000000VS5489BTVU7GTVLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:64b350375e83ed0d2a961174dc523d496a29d33c2a5d71a3aed16083dc51e60a@fussba
  ll-spielplan-kalender
 DTSTAMP:20261202T083212Z
@@ -308,6 +266,48 @@ DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-holtha
  usen-biene-tus-pewsum/-/spiel/0315MRO690000000VS5489BTVU7GTVLE
 URL:https://www.fussball.de/spiel/sv-holthausen-biene-tus-pewsum/-/spiel/03
  15MRO690000000VS5489BTVU7GTVLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7302bfa15336ede613806cee5aaa85b53d2d320ca7653e367e7ebd52a2e038ea@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261228T051230Z
+DTSTART;TZID=Europe/Berlin:20270411T150000
+DTEND;TZID=Europe/Berlin:20270411T164500
+SUMMARY:SV GW Mühlen - SV Holthausen Biene
+DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-gw-mue
+ hlen-sv-holthausen-biene/-/spiel/0315MRO540000000VS5489BTVU7GTVLE
+URL:https://www.fussball.de/spiel/sv-gw-muehlen-sv-holthausen-biene/-/spiel
+ /0315MRO540000000VS5489BTVU7GTVLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ce0204f67838cf05bf0fd858217f14bf47ae21987357eaf473a6285b2ae3ae03@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261228T051230Z
+DTSTART;TZID=Europe/Berlin:20270418T150000
+DTEND;TZID=Europe/Berlin:20270418T164500
+SUMMARY:SV Holthausen Biene - TV Dinklage
+DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-holtha
+ usen-biene-tv-dinklage/-/spiel/0315MRO4T8000000VS5489BTVU7GTVLE
+URL:https://www.fussball.de/spiel/sv-holthausen-biene-tv-dinklage/-/spiel/0
+ 315MRO4T8000000VS5489BTVU7GTVLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b82ad9d411f98327b9416209017987b92ed879f2144dc11de447da2e1c9e7cdf@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261228T051230Z
+DTSTART;TZID=Europe/Berlin:20270425T150000
+DTEND;TZID=Europe/Berlin:20270425T164500
+SUMMARY:SV Bevern - SV Holthausen Biene
+DESCRIPTION:Wettbewerb: Landesliga\nhttps://www.fussball.de/spiel/sv-bevern
+ -sv-holthausen-biene/-/spiel/0315MRO3U8000000VS5489BTVU7GTVLE
+URL:https://www.fussball.de/spiel/sv-bevern-sv-holthausen-biene/-/spiel/031
+ 5MRO3U8000000VS5489BTVU7GTVLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
